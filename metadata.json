@@ -1,0 +1,6 @@
+{
+  "name": "Ganesh Krushi Seva Kendra",
+  "description": "Online store for seeds, fertilizers, pesticides, and farming equipment from Ganesh Krushi Seva Kendra in Mengaon, Jamner, Jalgaon, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
